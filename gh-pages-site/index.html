@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Richie Taylor Holmes</title>
+  <meta name="description" content="Richie Taylor Holmes — Slow-burning electronic songs for the drive home. Listen, watch, and get in touch.">
+  <meta name="theme-color" content="#141312">
+
+  <!-- Social sharing -->
+  <meta property="og:title" content="Richie Taylor Holmes">
+  <meta property="og:description" content="Richie Taylor Holmes — Slow-burning electronic songs for the drive home. Listen, watch, and get in touch.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Questrial&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="label">Richie Taylor Holmes</a>
+
+      <nav aria-label="Main" class="main-nav">
+        <a href="#music" class="label muted-link">Music</a>
+        <a href="#videos" class="label muted-link">Videos</a>
+        <a href="#about" class="label muted-link">About</a>
+        <a href="#shows" class="label muted-link">Shows</a>
+        <a href="#contact" class="label muted-link">Contact</a>
+      </nav>
+
+      <button type="button" class="icon-btn menu-btn" aria-label="Open menu" aria-haspopup="dialog" aria-controls="mobile-menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile menu (slides in from the right on small screens) -->
+  <dialog id="mobile-menu" class="mobile-menu" aria-label="Site navigation">
+    <button type="button" class="icon-btn menu-close" aria-label="Close menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <p class="label mobile-menu-title">Richie Taylor Holmes</p>
+    <nav aria-label="Mobile">
+      <a href="#music" class="label muted-link">Music</a>
+      <a href="#videos" class="label muted-link">Videos</a>
+      <a href="#about" class="label muted-link">About</a>
+      <a href="#shows" class="label muted-link">Shows</a>
+      <a href="#contact" class="label muted-link">Contact</a>
+    </nav>
+  </dialog>
+
+  <main>
+
+    <!-- ============ HERO / LATEST RELEASE ============ -->
+    <section id="top">
+      <div class="container hero">
+        <!-- Clicking the cover plays track 1 -->
+        <button type="button" class="hero-cover" data-play-track="0" aria-label="Play Puddle Light">
+          <img src="img/cover-1.jpg"
+            alt="Cover art for Puddle Light — Single"
+            width="1000" height="1000" fetchpriority="high">
+        </button>
+
+        <div>
+          <h1>Richie Taylor Holmes</h1>
+          <p class="muted tagline">Slow-burning electronic songs for the drive home.</p>
+
+          <p class="label muted latest-label">Latest</p>
+          <p class="latest-title">Puddle Light — Single <span class="muted">· 2026</span></p>
+
+          <div class="hero-actions">
+            <button type="button" class="label listen-btn" data-play-track="0">Listen</button>
+            <a href="https://bandcamp.com" target="_blank" rel="noreferrer" class="label muted-link ext-link">Bandcamp
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10M7 17 17 7"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MUSIC ============
+         To add a track: copy an <li>, put the mp3 in /media and update the data-* values. -->
+    <section id="music">
+      <div class="container section">
+        <h2 class="label muted section-title">Music</h2>
+        <ol class="rows" id="tracklist">
+          <li>
+            <button type="button" class="track" aria-pressed="false"
+                    data-src="media/track-1.mp3" data-title="Puddle Light" data-release="Puddle Light — Single">
+              <span class="row-num">01</span>
+              <span class="row-main"><span>Puddle Light</span><span class="row-sub">Puddle Light — Single · 2026</span></span>
+              <span class="row-meta">1:10</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="track" aria-pressed="false"
+                    data-src="media/track-2.mp3" data-title="Night Shift" data-release="Overpass EP">
+              <span class="row-num">02</span>
+              <span class="row-main"><span>Night Shift</span><span class="row-sub">Overpass EP · 2026</span></span>
+              <span class="row-meta">1:04</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="track" aria-pressed="false"
+                    data-src="media/track-3.mp3" data-title="Moth at the Window" data-release="Overpass EP">
+              <span class="row-num">03</span>
+              <span class="row-main"><span>Moth at the Window</span><span class="row-sub">Overpass EP · 2025</span></span>
+              <span class="row-meta">1:16</span>
+            </button>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ VIDEOS ============ -->
+    <section id="videos">
+      <div class="container section">
+        <h2 class="label muted section-title">Videos</h2>
+        <video controls playsinline preload="metadata" class="video"
+               poster="img/video-poster.jpg">
+          <source src="media/night-shift.mp4" type="video/mp4">
+          Your browser can’t play this video. <a href="media/night-shift.mp4">Download it instead.</a>
+        </video>
+        <p class="video-title">Night Shift (Visualizer)</p>
+        <p class="muted small video-desc">Shot through the window of an all-night diner on the corner of the walk home.</p>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about">
+      <div class="container section">
+        <h2 class="label muted section-title">About</h2>
+        <div class="bio">
+          <p>Richie Taylor Holmes makes quiet electronic music from cassette loops, a secondhand synth and late walks home.</p>
+          <p>New music arrives in small batches: a single here, a short EP there, and the occasional video.</p>
+        </div>
+        <ul class="label social-links">
+          <li><a href="https://bandcamp.com" target="_blank" rel="noreferrer" class="ext-link">Bandcamp <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10M7 17 17 7"/></svg></a></li>
+          <li><a href="https://open.spotify.com" target="_blank" rel="noreferrer" class="ext-link">Spotify <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10M7 17 17 7"/></svg></a></li>
+          <li><a href="https://instagram.com" target="_blank" rel="noreferrer" class="ext-link">Instagram <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10M7 17 17 7"/></svg></a></li>
+          <li><a href="https://youtube.com" target="_blank" rel="noreferrer" class="ext-link">YouTube <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10M7 17 17 7"/></svg></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SHOWS ============ -->
+    <section id="shows">
+      <div class="container section">
+        <h2 class="label muted section-title">Shows</h2>
+        <ul class="rows">
+          <li class="show">
+            <span class="row-num">4 Dec 2026</span>
+            <span class="row-main"><span>The Lamplight Room</span><span class="row-sub">Portland, OR</span></span>
+            <span class="label"><a href="https://example.com/tickets" target="_blank" rel="noreferrer" class="ext-link">Tickets <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10M7 17 17 7"/></svg></a></span>
+          </li>
+          <li class="show">
+            <span class="row-num">11 Dec 2026</span>
+            <span class="row-main"><span>Low Tide Hall</span><span class="row-sub">Seattle, WA</span></span>
+            <span class="label muted">Sold out</span>
+          </li>
+          <li class="show">
+            <span class="row-num">22 Jan 2027</span>
+            <span class="row-main"><span>Overpass Records — In-store set</span><span class="row-sub">Oakland, CA</span></span>
+            <span class="label"><a href="https://example.com/tickets" target="_blank" rel="noreferrer" class="ext-link">Tickets <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10M7 17 17 7"/></svg></a></span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============
+         HOW THE FORM SENDS MESSAGES
+         - data-formspree empty: "Send" opens the visitor's email app, addressed to data-email.
+         - To receive messages without that step, make a free form at formspree.io and paste its
+           address (e.g. https://formspree.io/f/abcdwxyz) into data-formspree below. -->
+    <section id="contact">
+      <div class="container section">
+        <h2 class="label muted section-title">Contact</h2>
+        <div class="contact-grid">
+          <p class="muted">Bookings, collaborations and everything else. Or email
+            <a href="mailto:hello@richietaylorholmes.example" class="text-link">hello@richietaylorholmes.example</a>.</p>
+
+          <form name="contact" method="POST" class="contact-form" id="contact-form"
+                data-formspree=""
+                data-email="hello@richietaylorholmes.example">
+            <p hidden><label>Leave empty <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+
+            <div class="field">
+              <label for="c-name" class="label muted">Name</label>
+              <input id="c-name" name="name" autocomplete="name" required maxlength="100">
+            </div>
+            <div class="field">
+              <label for="c-email" class="label muted">Email</label>
+              <input id="c-email" name="email" type="email" autocomplete="email" required maxlength="254">
+            </div>
+            <div class="field">
+              <label for="c-message" class="label muted">Message</label>
+              <textarea id="c-message" name="message" rows="4" required maxlength="2000"></textarea>
+            </div>
+            <button type="submit" class="label outline-btn">Send</button>
+            <p class="form-status small" role="status" hidden></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="label muted">© <span id="year">2026</span> Richie Taylor Holmes</p>
+    </div>
+  </footer>
+
+  <!-- ============ AUDIO PLAYER (appears when a track is played) ============ -->
+  <div class="player" role="region" aria-label="Audio player">
+    <div class="player-progress" aria-hidden="true"><div class="player-progress-fill"></div></div>
+    <div class="container player-inner">
+      <div class="player-info">
+        <p class="player-title"></p>
+        <p class="player-release muted"></p>
+      </div>
+      <div class="player-controls">
+        <button type="button" class="icon-btn icon-btn-sm" data-action="prev" aria-label="Previous track">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="filled"><path d="M17.97 4.29A2 2 0 0 1 21 6v12a2 2 0 0 1-3.03 1.72l-10-6a2 2 0 0 1 0-3.43z"/><path d="M3 20V4" class="stroke"/></svg>
+        </button>
+        <button type="button" class="icon-btn primary-btn" data-action="toggle" aria-label="Play">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="filled icon-play"><path d="M5 5a2 2 0 0 1 3-1.73l12 7a2 2 0 0 1 0 3.46l-12 7A2 2 0 0 1 5 19z"/></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="filled icon-pause"><rect x="14" y="3" width="5" height="18" rx="1"/><rect x="5" y="3" width="5" height="18" rx="1"/></svg>
+        </button>
+        <button type="button" class="icon-btn icon-btn-sm" data-action="next" aria-label="Next track">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="filled"><path d="M6.03 4.29A2 2 0 0 0 3 6v12a2 2 0 0 0 3.03 1.72l10-6a2 2 0 0 0 0-3.43z"/><path d="M21 4v16" class="stroke"/></svg>
+        </button>
+      </div>
+      <div class="player-seek">
+        <span class="time time-current">0:00</span>
+        <input type="range" class="seek" min="0" max="0" step="0.1" value="0" aria-label="Seek">
+        <span class="time time-duration">0:00</span>
+      </div>
+      <div class="player-volume">
+        <button type="button" class="icon-btn icon-btn-sm" data-action="mute" aria-label="Mute">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-vol"><path d="M11 4.7a.7.7 0 0 0-1.2-.5L6.4 7.6A1.4 1.4 0 0 1 5.4 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.4a1.4 1.4 0 0 1 1 .4l3.4 3.4a.7.7 0 0 0 1.2-.5z"/><path d="M16 9a5 5 0 0 1 0 6M19.36 18.36a9 9 0 0 0 0-12.73"/></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-muted"><path d="M11 4.7a.7.7 0 0 0-1.2-.5L6.4 7.6A1.4 1.4 0 0 1 5.4 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.4a1.4 1.4 0 0 1 1 .4l3.4 3.4a.7.7 0 0 0 1.2-.5z"/><path d="m16.5 14.5 5-5M16.5 9.5l5 5"/></svg>
+        </button>
+        <input type="range" class="volume" min="0" max="1" step="0.01" value="0.85" aria-label="Volume">
+      </div>
+    </div>
+  </div>
+  <audio preload="none"></audio>
+</body>
+</html>
